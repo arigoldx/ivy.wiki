@@ -1,4 +1,20 @@
-I feel that the best way to get a sense of what Ivy should _do_ is to think about and list the different activities of teaching where Ivy might be able to help.
+# continuous assessment
+
+It's not that we have too much assessment (i.e. "testing") it's that we have too little. Waaaaaay too little. And with waaaaay too much warning. And the assessment that we do is, well, not good. It's not too functional. It doesn't show much. The data's bad.
+
+When a test occurs only once a year, and you have students spend a lot of time in preparation for that test, only a small percentage of the final assessment is representative of any particular student's abilities. THat is, those math and reading tests only slightly test math and reading.
+
+# meta
+
+A way to get a sense of ivy's functionality is to think about questions that we'd like to ask about our students.
+
+* What works best for each student?
+
+That is, how does a student like Eleanor learn <a particular subject>? Given good assessments of <a particular subject> how did she (we!) do? What activities "resulted" in that outcome? How was Eleanor during that time?
+
+# listing classroom activities
+
+I feel that one way to get a sense of what Ivy should _do_ is to think about and list the different activities of teaching where Ivy might be able to help.
 
 For the purposes of concrete examples and user stores, I'm writing from the perspective of a music teacher but also thinking about teaching activities in general.
 
