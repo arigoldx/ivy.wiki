@@ -1,8 +1,8 @@
 # continuous assessment
 
-It's not that we have too much assessment (i.e. "testing") it's that we have too little. Waaaaaay too little. And with waaaaay too much warning. And the assessment that we do is, well, not good. It's not too functional. It doesn't show much. The data's bad.
+It's not that we have too much assessment (i.e. "testing") it's that we have too little. Waaaaaay too little. And with waaaaay too much warning. And the assessment that we do is, well, not good. It's not too functional. It doesn't show much. The data could be better.
 
-When a test occurs only once a year, and you have students spend a lot of time in preparation for that test, only a small percentage of the final assessment is representative of any particular student's abilities. THat is, those math and reading tests only slightly test math and reading.
+When a test occurs only once a year, and you have students spend a lot of time in preparation for that test, only a small percentage of the final assessment is representative of any particular student's abilities. That is, those math and reading tests only slightly test math and reading.
 
 # meta
 
